@@ -1,0 +1,5 @@
+{
+  "name": "HASH - Fraud Detection",
+  "description": "An application to instantly verify receipts and crypto wallets to detect fraud, inspired by the concept of a 'Google for Fraud Detection' for the Nigerian market.",
+  "requestFramePermissions": []
+}
